@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="28" viewBox="0 0 108 28">
+  <rect x="0.5" y="0.5" width="107" height="27" rx="13.5"
+        fill="#EDE5FA" stroke="#D5C5EE"/>
+  <text x="14" y="18" font-family="Arial, sans-serif"
+        font-size="12" font-weight="600" fill="#62418C">
+    Portfolio
+  </text>
+  <path d="M81 18 L89 10 M82 10 H89 V17"
+        fill="none" stroke="#62418C" stroke-width="1.5"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
